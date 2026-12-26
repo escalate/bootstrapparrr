@@ -1,3 +1,9 @@
+## [1.11.3](https://github.com/escalate/bootstrapparrr/compare/v1.11.2...v1.11.3) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update module github.com/gin-gonic/gin to v1.13.0 ([6e07d3b](https://github.com/escalate/bootstrapparrr/commit/6e07d3b2910381dd8f91684e69338873a5e03343))
+
 ## [1.11.2](https://github.com/escalate/bootstrapparrr/compare/v1.11.1...v1.11.2) (2026-02-28)
 
 ### Bug Fixes
